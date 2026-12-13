@@ -27,6 +27,12 @@
       "event_type_url": "Exo",
       "event_url": "https://tv2.bitstreaming.net:3235/multi_live/play_720.m3u8",
       "event_country": "Bolivia"
+    },     {
+      "event_name_channel": "Bolivia TV 2",
+      "event_image_url": "http://imgfz.com/i/rRXvw1U.jpeg",
+      "event_type_url": "Exo",
+      "event_url": "https://live2.eu-north-1b.cf.dmcdn.net/sec2(fnnOGGXJp0nopLWeyjCTIdl-45uV4HR0yE2rnzSs7oefrhLvJAgf_z3-dTUU64h6FvMQxf2QwUG6HIKoL6tPAf70Zg1vFFL_Os2UOY_yfaWGVrU6_7gm-nvCrkV5XehWmeqhebCGhWhZwr4kDfq_kXtA4b1LwW6hFeVPufL2unQTLGngZmFbHp_NECgzM27QjwDvyGKwpxO5IKev95hkyw)/cloud/007/3/x9nzqpo/d/live-aac-128.m3u8",
+      "event_country": "Bolivia"
     },
     {
       "event_name_channel": "RTP",
